@@ -30,11 +30,11 @@
   },
   "devDependencies": {
     "@next/bundle-analyzer": "^16.5.0",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.96.0",
     "rimraf": "^6.1.4",
     "typescript": "^7.0.2"
   }

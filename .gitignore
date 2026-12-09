@@ -134,3 +134,5 @@ next-env.d.ts
 !.env.local.example
 
 .serena
+
+.DS_Store

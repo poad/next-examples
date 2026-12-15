@@ -36,8 +36,6 @@ const server = new ApolloServer<MyContext>({
     warn: (message) => logger.warn(message),
     error: (message) => logger.error(message),
   },
-  // Apollo Server v5の新機能：400エラーの適切な処理
-  status400ForVariableCoercionErrors: true,
   // フォーマットエラーの改善
   formatError: (formattedError) => {
     // 本番環境では詳細なエラー情報を隠す

@@ -14,21 +14,20 @@
     "clean": "rimraf build"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
     "graphql": "^17.1.0",
     "graphql-request": "^7.4.0"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^26.6.12",
     "@types/qs": "^6.15.1",
-    "@typescript/native": "npm:typescript@^7.0.2",
-    "aws-cdk": "^2.1149.0",
+    "aws-cdk": "^2.1150.0",
     "esbuild": "^0.28.2",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "tsx": "^4.23.15",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
+    "typescript": "^7.1.2"
   }
 }

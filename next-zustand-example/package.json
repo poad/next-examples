@@ -23,28 +23,23 @@
     "@mui/material": "^9.6.0",
     "@mui/material-nextjs": "^9.6.0",
     "@mui/system": "^9.6.0",
-    "next": "^16.5.2",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "web-vitals": "^6.2.3",
     "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@next/bundle-analyzer": "^16.5.2",
+    "@next/bundle-analyzer": "^16.5.3",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "autoprefixer": "^10.7.1",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "rimraf": "^6.1.4",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2"
-  },
-  "engines": {
-    "npm": "use pnpm please!",
-    "pnpm": ">=8.7.1",
-    "yarn": "use pnpm please!"
+    "typescript": "^7.1.2"
   }
 }

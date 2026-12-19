@@ -16,11 +16,11 @@
     "all": "pnpm lint && pnpm build"
   },
   "dependencies": {
-    "@apollo/client": "^4.3.9",
+    "@apollo/client": "^4.3.11",
     "cross-env": "^10.1.0",
     "graphql": "^17.1.0",
     "msw": "^3.0.10",
-    "next": "^16.5.2",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "rxjs": "^7.8.2",
@@ -32,11 +32,11 @@
     "@graphql-codegen/typescript-msw": "^5.0.0",
     "@graphql-codegen/typescript-react-apollo": "^6.0.1",
     "@graphql-typed-document-node/core": "^3.2.0",
-    "@next/bundle-analyzer": "^16.5.2",
-    "@types/node": "^26.6.11",
+    "@next/bundle-analyzer": "^16.5.3",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }

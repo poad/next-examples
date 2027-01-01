@@ -4764,8 +4764,8 @@ packages:
     resolution: {integrity: sha512-BDMdYFcerLQkwA2RTldxOqRCs6ZQD1S7UgP3pUdGUkcbgTrP/V5ko77ZkCww9DHmC4lpoYuwigGfQYj285gMvA==}
     engines: {node: '>=18.0.0'}
 
-  '@whatwg-node/node-fetch@0.9.5':
-    resolution: {integrity: sha512-Xy4Oz+IK+wmJH0hv9IBsyyBcuH6RkUrcdsb0WHe6Gk8UGIRledS5NNkQC9omy0/DJw9Tgfa+z9Daw75iNxHLsA==}
+  '@whatwg-node/node-fetch@0.9.6':
+    resolution: {integrity: sha512-iKhzfaG8rzl3ptFMe/VNXlZ3pejdV6NtdmLHf9E8920uYNZ9wW3DqWucnLHf6TuUFDV7x/H9RMjxACeJFlwcig==}
     engines: {node: '>=22.15.0'}
 
   '@whatwg-node/promise-helpers@1.3.2':
@@ -5996,10 +5996,6 @@ packages:
   mimic-function@5.0.1:
     resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
     engines: {node: '>=18'}
-
-  minimatch@11.0.25:
-    resolution: {integrity: sha512-Oru0C4Ixg+f5WOkcNlaA3a3ZSsLFuCcAlQ0WLA38XtPK55REJF5HwH2nU/c2uCwdDf4vpzrXsYQ/Bx4oigVlVA==}
-    engines: {node: 20 || >=22}
 
   minimatch@11.0.26:
     resolution: {integrity: sha512-WI2868MTC3bkfoY/6xWsokxhcQe6vELiVHGqdC2u2d1trdIbSk3+fX9gVBkY84RXBP1zVntpcqySanCH9LzhJA==}
@@ -10745,7 +10741,7 @@ snapshots:
   '@ts-morph/common@0.20.0':
     dependencies:
       fast-glob: 3.3.3
-      minimatch: 11.0.25
+      minimatch: 11.0.26
       mkdirp: 2.1.6
       path-browserify: 1.0.1
 
@@ -10962,7 +10958,7 @@ snapshots:
 
   '@whatwg-node/fetch@0.12.1':
     dependencies:
-      '@whatwg-node/node-fetch': 0.9.5
+      '@whatwg-node/node-fetch': 0.9.6
       urlpattern-polyfill: 10.1.0
 
   '@whatwg-node/node-fetch@0.8.6':
@@ -10972,7 +10968,7 @@ snapshots:
       '@whatwg-node/promise-helpers': 1.3.2
       tslib: 2.9.1
 
-  '@whatwg-node/node-fetch@0.9.5':
+  '@whatwg-node/node-fetch@0.9.6':
     dependencies:
       '@fastify/busboy': 3.2.7
       '@whatwg-node/disposablestack': 0.1.0
@@ -11761,7 +11757,7 @@ snapshots:
       cosmiconfig: 8.3.6(typescript@7.1.2)
       graphql: 17.1.0
       jiti: 2.7.0
-      minimatch: 11.0.25
+      minimatch: 11.0.26
       string-env-interpolation: 1.0.1
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -12175,11 +12171,6 @@ snapshots:
   mime@1.6.0: {}
 
   mimic-function@5.0.1: {}
-
-  minimatch@11.0.25:
-    dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
-      brace-expansion: 5.1.6
 
   minimatch@11.0.26:
     dependencies:
